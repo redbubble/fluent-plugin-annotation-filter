@@ -17,9 +17,9 @@ Gem::Specification.new do |gem|
   gem.test_files    = gem.files.grep(%r{^(test|spec|features)/})
   gem.require_paths = ["lib"]
 
-  gem.required_ruby_version = '>= 3.2'
+  gem.required_ruby_version = '>= 3.3'
 
-  gem.add_runtime_dependency "fluentd", '~> 1.19.3', '>= 1.19.3'
+  gem.add_runtime_dependency "fluentd", '~> 1.20.1', '>= 1.20.1'
 
   gem.add_development_dependency "rspec", "~> 3.13"     # Like all our other Ruby projects, our tests are in RSpec
   gem.add_development_dependency "test-unit", "~> 3.7" # TestUnit is, however, used by fluentd's test driver and must be included
