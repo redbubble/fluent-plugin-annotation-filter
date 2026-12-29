@@ -1,9 +1,9 @@
 .PHONY: all help clean push test build lock
 
-export VERSION = 1.0.7
+export VERSION = 1.0.8
 export AWS_DEFAULT_REGION = us-east-1
 
-RUBY_VERSION := 4.0.5
+RUBY_VERSION := 4.0.10
 
 DOCKER_RUN := docker run \
 	--rm \
